@@ -1,8 +1,8 @@
 GIT
   remote: https://github.com/lazaronixon/css-zero.git
-  revision: 44ff4189ed14d4f1cbe4cf462c247813904fdcfc
+  revision: 6370a1ad701a60ee5eb638ee925a5e34fa661052
   specs:
-    css-zero (3.1.0)
+    css-zero (3.2.0)
 
 GEM
   remote: https://rubygems.org/
@@ -522,7 +522,7 @@ DEPENDENCIES
   brakeman
   bundler-audit
   capybara
-  css-zero (~> 3.1)!
+  css-zero (~> 3.2)!
   dartsass-rails (~> 0.5.1)
   debug
   devise
