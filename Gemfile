@@ -65,7 +65,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "css-zero", "~> 3.1", github: "lazaronixon/css-zero"
+gem "css-zero", "~> 3.2", github: "lazaronixon/css-zero"
 gem 'devise'
 gem "erb-formatter"
 gem "htmlbeautifier"
